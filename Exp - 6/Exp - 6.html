@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            min-height: 320px;
+            margin: auto;
+            border: 1px solid #555;
+            padding: 10px;
+            background-color: white;
+        }
+
+        /* Header */
+        header {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Product Card */
+        .product-card {
+            width: 270px;
+            margin: 20px auto;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        /* Product Image */
+        .product-image {
+            height: 140px;
+            background-color: #e8f0eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-image svg {
+            width: 170px;
+            height: 135px;
+        }
+
+        /* Product Details */
+        .product-info {
+            padding: 10px;
+        }
+
+        .product-info h3 {
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .description {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 7px;
+        }
+
+        /* Price */
+        .price {
+            color: #198754;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: #888;
+            font-size: 11px;
+            text-decoration: line-through;
+            margin-left: 5px;
+        }
+
+        /* Add to Cart Button */
+        .cart-btn {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            background-color: #0878df;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .cart-btn:hover {
+            background-color: #0056b3;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            ShopEasy
+        </header>
+
+        <div class="product-card">
+
+            <div class="product-image">
+                <!-- T-Shirt Illustration -->
+                <svg viewBox="0 0 200 150"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path d="
+                        M65 12
+                        L35 5
+                        L10 30
+                        L30 55
+                        L43 45
+                        L43 145
+                        L157 145
+                        L157 45
+                        L170 55
+                        L190 30
+                        L165 5
+                        L135 12
+                        Q100 35 65 12
+                        Z"
+                        fill="#176b52"/>
+                </svg>
+            </div>
+
+            <div class="product-info">
+
+                <h3>Classic Cotton T-Shirt</h3>
+
+                <p class="description">
+                    Soft, breathable cotton. Regular fit.
+                    Available in multiple colors.
+                </p>
+
+                <p>
+                    <span class="price">₹799</span>
+                    <span class="old-price">₹1,499</span>
+                </p>
+
+                <button class="cart-btn"
+                    onclick="addToCart()">
+                    Add to Cart
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function addToCart() {
+            alert("Product added to cart successfully!");
+        }
+    </script>
+
+</body>
+</html>
