@@ -1,0 +1,33 @@
+/* Normal CSS - Desktop View */
+
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 40px;
+    width: 150px;
+    font-size: 25px;
+    border: 2px solid blue;
+}
+
+/* Breakpoint - Mobile View */
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: 200px;
+    }
+}
