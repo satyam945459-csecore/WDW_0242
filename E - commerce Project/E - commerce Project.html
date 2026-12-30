@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leafy - Indoor Plant Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="E - commerce Project.css">
+</head>
+<body>
+  <!-- One plant drawing, reused for every product -->
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="plant" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <path d="M50 66C20 62 12 42 14 30c22 2 36 16 36 36z"/>
+        <path d="M50 66c30-4 38-24 36-36-22 2-36 16-36 36z"/>
+        <path d="M50 66C36 46 38 20 50 6c12 14 14 40 0 60z"/>
+      </g>
+      <path d="M30 64h40l-6 32H36z" fill="#c8623c"/>
+      <rect x="27" y="62" width="46" height="8" rx="3" fill="#a94d2b"/>
+    </symbol>
+  </svg>
+
+  <header>
+    <a class="logo" href="#">Leafy</a>
+    <nav><a href="#shop">Shop</a><a href="#why">Why us</a><a href="#">Cart (0)</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Bring your room to life</h1>
+      <p>Healthy indoor plants, packed with care and delivered to your door.</p>
+      <a class="btn" href="#shop">Shop plants</a>
+    </div>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#plant"/></svg>
+  </section>
+
+  <main id="shop">
+    <h2>Popular plants</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="art" style="background:#ffd9c7; color:#1f6f4a"><svg viewBox="0 0 100 100" aria-label="Monstera"><use href="#plant"/></svg></div>
+        <h3>Monstera</h3>
+        <p>Loves bright, indirect light</p>
+        <div class="buy"><strong>₹599</strong><button>Add to cart</button></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#d9e8ff; color:#4c7a2a"><svg viewBox="0 0 100 100" aria-label="Snake Plant"><use href="#plant"/></svg></div>
+        <h3>Snake Plant</h3>
+        <p>Needs very little water</p>
+        <div class="buy"><strong>₹349</strong><button>Add to cart</button></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#f3dcff; color:#17654f"><svg viewBox="0 0 100 100" aria-label="Peace Lily"><use href="#plant"/></svg></div>
+        <h3>Peace Lily</h3>
+        <p>Happy in shady rooms</p>
+        <div class="buy"><strong>₹449</strong><button>Add to cart</button></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#fff0b8; color:#3f8f3a"><svg viewBox="0 0 100 100" aria-label="Money Plant"><use href="#plant"/></svg></div>
+        <h3>Money Plant</h3>
+        <p>Easy for beginners</p>
+        <div class="buy"><strong>₹249</strong><button>Add to cart</button></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#ccefe3; color:#2f7d32"><svg viewBox="0 0 100 100" aria-label="Areca Palm"><use href="#plant"/></svg></div>
+        <h3>Areca Palm</h3>
+        <p>Fills an empty corner</p>
+        <div class="buy"><strong>₹799</strong><button>Add to cart</button></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#ffd6de; color:#245c43"><svg viewBox="0 0 100 100" aria-label="Rubber Plant"><use href="#plant"/></svg></div>
+        <h3>Rubber Plant</h3>
+        <p>Glossy, sturdy leaves</p>
+        <div class="buy"><strong>₹549</strong><button>Add to cart</button></div>
+      </article>
+    </div>
+  </main>
+
+  <section id="why" class="why">
+    <div>🚚<h3>Free delivery</h3><p>On orders above ₹999</p></div>
+    <div>🌱<h3>Care guide</h3><p>Included with every plant</p></div>
+    <div>🔁<h3>Easy replacement</h3><p>If it arrives damaged</p></div>
+  </section>
+
+  <footer>© 2026 Leafy. A practice project.</footer>
+</body>
+</html>
